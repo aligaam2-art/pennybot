@@ -1,0 +1,8 @@
+# Thursday 03 December 2026
+
+Stocks watched: 10
+
+Current rules: 0 trades, 0 wins, +0.00R, $+0.00
+With market structure: 0 trades, 0 wins, +0.00R, $+0.00
+Morning only: 0 trades, 0 wins, +0.00R, $+0.00
+Opening range breakout: 0 trades, 0 wins, +0.00R, $+0.00
