@@ -1,6 +1,6 @@
 # Tuesday 29 December 2026
 
-Stocks watched: 7
+Stocks watched: 0
 
 Current rules: 0 trades, 0 wins, +0.00R, $+0.00
 With market structure: 0 trades, 0 wins, +0.00R, $+0.00
